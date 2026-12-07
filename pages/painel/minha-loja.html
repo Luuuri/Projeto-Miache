@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja - MIAche</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+
+    <link rel="stylesheet" href="/static/css/minha-loja.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body class="pagina-minha-loja">
+    <div class="tela">
+        <header class="cabecalho-loja">
+            <a class="btn-voltar" href="descobrir.html" aria-label="Voltar para Descobrir">
+                <span class="espaco-icone" aria-hidden="true">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </span>
+            </a>
+
+            <h1>Minha Loja</h1>
+
+            <button class="btn-editar" type="button">Editar loja</button>
+        </header>
+
+        <main class="conteudo-loja">
+            <section class="resumo-loja" aria-labelledby="nome-loja">
+                <img
+                    class="foto-loja"
+                    src="/static/img/Foto da banca de artesanato.png"
+                    alt="Banca de artesanato da Loja do Tio João"
+                >
+
+                <div class="dados-loja">
+                    <h2 id="nome-loja">Loja do Tio João</h2>
+                    <span class="etiqueta-polo">Ver-o-Peso</span>
+
+                    <ul class="detalhes-loja">
+                        <li>
+                            <span class="espaco-icone" aria-hidden="true">
+                                <i class="fa-regular fa-location-dot"></i>
+                            </span>
+                            <span>Setor de Artesanato, Box 14</span>
+                        </li>
+                        <li>
+                            <span class="espaco-icone" aria-hidden="true">
+                                <i class="fa-regular fa-clock"></i>
+                            </span>
+                            <span>Seg a Sáb • 07h às 17h</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <button class="btn-adicionar" type="button">
+                <span class="espaco-icone" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+                Adicionar produto
+            </button>
+
+            <section class="produtos" aria-labelledby="titulo-produtos">
+                <div class="cabecalho-produtos">
+                    <h2 id="titulo-produtos">Meus produtos</h2>
+                    <p>3 itens</p>
+                </div>
+
+                <ul class="lista-produtos">
+                    <li class="card-produto">
+                        <div class="miniatura-produto" aria-hidden="true"></div>
+
+                        <div class="info-produto">
+                            <h3>Cesta de Vime<br>Natural</h3>
+                            <p class="preco-produto">R$ 45,00</p>
+                        </div>
+
+                        <button class="btn-opcoes" type="button" aria-label="Opções de Cesta de Vime Natural">
+                            <span class="espaco-icone" aria-hidden="true">
+                                <i class="fa-solid fa-ellipsis"></i>
+                            </span>
+                        </button>
+                    </li>
+
+                    <li class="card-produto">
+                        <div class="miniatura-produto" aria-hidden="true"></div>
+
+                        <div class="info-produto">
+                            <h3>Bolsa de Palha<br>Artesanal</h3>
+                            <p class="preco-produto">R$ 65,00</p>
+                        </div>
+
+                        <button class="btn-opcoes" type="button" aria-label="Opções de Bolsa de Palha Artesanal">
+                            <span class="espaco-icone" aria-hidden="true">
+                                <i class="fa-solid fa-ellipsis"></i>
+                            </span>
+                        </button>
+                    </li>
+
+                    <li class="card-produto">
+                        <div class="miniatura-produto" aria-hidden="true"></div>
+
+                        <div class="info-produto">
+                            <h3>Jogo Americano<br>de Fibra</h3>
+                            <p class="preco-produto">R$ 30,00</p>
+                        </div>
+
+                        <button class="btn-opcoes" type="button" aria-label="Opções de Jogo Americano de Fibra">
+                            <span class="espaco-icone" aria-hidden="true">
+                                <i class="fa-solid fa-ellipsis"></i>
+                            </span>
+                        </button>
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

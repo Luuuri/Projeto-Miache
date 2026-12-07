@@ -1,0 +1,342 @@
+:root {
+    --fundo: #fafbf7;
+    --texto: #183329;
+    --texto-secundario: #6b756f;
+    --verde: #ace557;
+    --roxo: #8142f3;
+    --borda: #e3e7e0;
+    --branco: #fff;
+
+    --cor-categoria1: #ace557;
+    --cor-categoria2: #17a2ff;
+    --cor-categoria3: #ed2568;
+    --cor-categoria4: #ffc300;
+    --cor-categoria5: #ffa200;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font: 400 13px/1.4 Inter, system-ui, sans-serif;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+button, input {
+    font: inherit;
+}
+
+button {
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+}
+
+:where(a, button):focus-visible {
+    outline: 2px solid var(--texto);
+    outline-offset: 3px;
+}
+
+.tela {
+    width: min(100%, 390px);
+    margin-inline: auto;
+    padding: 24px 20px 55px;
+}
+
+/* Topo e boas-vindas */
+.barra-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 33px;
+}
+
+.logo {
+    display: block;
+    width: 81px;
+    height: 33px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.btn-minha-loja,
+.btn-rota,
+.btn-cadastro {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 700;
+}
+
+.btn-minha-loja {
+    min-height: 33px;
+    padding-inline: 8px;
+    gap: 5px;
+    border-radius: 8px;
+    background: var(--roxo);
+    color: var(--branco);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cabecalho {
+    margin-top: 8px;
+}
+
+.cabecalho h1 {
+    font-size: 28px;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+}
+
+.cabecalho p {
+    margin-top: 8px;
+    color: var(--texto-secundario);
+}
+
+/* Busca */
+.busca {
+    margin-top: 10px;
+}
+
+.campo-busca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 54px;
+    padding-inline: 16px;
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    background: var(--branco);
+}
+
+.campo-busca:focus-within {
+    outline: 2px solid var(--texto);
+    outline-offset: 2px;
+}
+
+.campo-busca input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: var(--texto);
+    font-size: 12px;
+}
+
+.campo-busca input::placeholder {
+    color: var(--texto-secundario);
+    opacity: 1;
+}
+
+/* Categorias */
+.categorias {
+    margin-top: 10px;
+}
+
+.categorias h2 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.cards-categoria {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 7px;
+    margin: 33px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card-categoria {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.icone-categoria {
+    display: grid;
+    place-items: center;
+    width: min(50px, 100%);
+    aspect-ratio: 1;
+    border-radius: 17px;
+    background: var(--cor-categoria);
+    font-size: 19px;
+}
+
+.ver-o-peso { background-color: var(--cor-categoria1); }
+.comercio   { background-color: var(--cor-categoria2); }
+.artesanato { background-color: var(--cor-categoria3); }
+.alimentos  { background-color: var(--cor-categoria4); }
+.vestuario  { background-color: var(--cor-categoria5); }
+
+/* Destaques */
+.destaques {
+    margin-top: 21px;
+}
+
+.destaques h2 {
+    font-size: 20px;
+}
+
+.destaques > p {
+    margin-top: 4px;
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+.cards-destaque {
+    display: grid;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.card-destaque {
+    display: grid;
+    grid-template-columns: minmax(0, 31.5%) minmax(0, 1fr);
+    align-items: center;
+    gap: 14px;
+    min-height: 180px;
+    padding: 12px;
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    background: var(--branco);
+}
+
+.img-destaque {
+    display: grid;
+    align-self: stretch;
+    place-items: center;
+    min-height: 154px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #eceeea;
+    color: #788479;
+    font-size: 20px;
+}
+
+.etiqueta {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.etiqueta-artesanato {
+    background: #fde8ef;
+    color: #9d1746;
+}
+
+.etiqueta-alimentos {
+    background: #fff3c5;
+    color: #705000;
+}
+
+.info-destaque h3 {
+    margin-top: 7px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.info-destaque p {
+    margin-top: 7px;
+    color: var(--texto-secundario);
+    font-size: 11px;
+}
+
+.btn-rota {
+    width: 100%;
+    min-height: 39px;
+    margin-top: 7px;
+    border-radius: 10px;
+    background: var(--verde);
+    color: #102f0b;
+    font-size: 12px;
+}
+
+/* Convite para lojistas e rodapé */
+.cadastro {
+    margin-top: 21px;
+    padding: 22px 20px;
+    border-radius: 22px;
+    background: var(--verde);
+}
+
+.cadastro-selo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 20px;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.cadastro-selo i {
+    width: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.cadastro h2 {
+    margin-top: 14px;
+    font-size: 21px;
+    line-height: 1.2;
+}
+
+.cadastro p {
+    margin-top: 14px;
+    color: #284822;
+}
+
+.btn-cadastro {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 14px;
+    border-radius: 12px;
+    background: var(--texto);
+    color: var(--branco);
+    font-size: 11px;
+}
+
+.btn-cadastro i {
+    color: var(--verde);
+}
+
+.rodape {
+    margin-top: 21px;
+    color: var(--texto-secundario);
+    text-align: center;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+@media (max-width: 359px) {
+    .tela {
+        padding-inline: 14px;
+    }
+
+    .cards-categoria {
+        gap: 4px;
+    }
+
+    .card-destaque {
+        gap: 10px;
+    }
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Loja - MIAche</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="/static/css/editar-loja.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body class="pagina-editar">
+    <div class="tela">
+        <header class="cabecalho">
+            <a class="btn-voltar" href="minha-loja.html" aria-label="Voltar para Minha Loja">
+                <i class="fa-solid fa-arrow-left"></i>
+            </a>
+            <h1>Editar Loja</h1>
+        </header>
+
+        <main>
+            <form class="form-loja" method="post" enctype="multipart/form-data">
+                <div class="campo">
+                    <label for="nome">Nome da loja ou banca</label>
+                    <input id="nome" name="nome" type="text" value="Loja da Tia Joana" required>
+                </div>
+
+                <fieldset class="campo">
+                    <legend>Onde fica seu negócio?</legend>
+
+                    <div class="opcoes-polo">
+                        <input class="sr-only" id="ver-o-peso" name="polo"
+                               type="radio" value="ver-o-peso" checked>
+                        <label for="ver-o-peso">
+                            <i class="fa-solid fa-check"></i>
+                            Ver-o-Peso
+                        </label>
+
+                        <input class="sr-only" id="comercio" name="polo"
+                               type="radio" value="comercio">
+                        <label for="comercio">
+                            <i class="fa-solid fa-check"></i>
+                            Comércio
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="referencia">Ponto de referência / Box / Rua</label>
+                    <input id="referencia" name="referencia" type="text"
+                           value="Setor de Artesanato, Box 14">
+                </div>
+
+                <div class="campo">
+                    <label for="horario">Horário de funcionamento</label>
+                    <input id="horario" name="horario" type="text"
+                           value="Seg a Sáb • 07h às 17h">
+                </div>
+
+                <section class="capa" aria-labelledby="titulo-capa">
+                    <div class="capa-topo">
+                        <h2 id="titulo-capa">Foto / Capa da loja ou banca</h2>
+                        <span>Opcional</span>
+                    </div>
+
+                    <div class="card-capa">
+                        <img class="foto-capa" src="/static/img/Foto da banca de artesanato.png"
+                             alt="Banca de artesanato da loja">
+
+                        <div class="acoes-capa">
+                            <input class="sr-only" id="foto" name="foto" type="file" accept="image/*">
+                            <label class="btn-trocar" for="foto">
+                                <i class="fa-regular fa-camera"></i>
+                                Trocar foto
+                            </label>
+
+                            <button class="btn-remover" type="button">
+                                Remover
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card-capa capa-vazia" hidden>
+
+                        <input class="sr-only" id="foto-vazia" name="foto" type="file" accept="image/*">
+                        <label class="btn-trocar" for="foto-vazia">
+                            <i class="fa-solid fa-plus"></i>
+                        </label>
+
+                        <h3>Adicionar foto</h3>
+
+                        <p>Mostre sua loja ou banca.</p>
+                    </div>
+                </section>
+
+                <div class="acoes-form">
+                    <button class="btn-salvar" type="submit" name="acao" value="salvar">
+                        SALVAR
+                    </button>
+                    <a class="btn-cancelar" href="minha-loja.html">Cancelar</a>
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <script>
+        const capaComFoto = document.querySelector('.card-capa:not(.capa-vazia)');
+        const capaVazia   = document.querySelector('.capa-vazia');
+        const btnAdicionar = capaVazia.querySelector('.btn-trocar');
+
+        // "Remover" → esconde a foto e mostra a capa vazia
+        document.querySelector('.btn-remover').addEventListener('click', () => {
+            capaComFoto.hidden = true;
+            capaVazia.hidden = false;
+            btnAdicionar.focus();
+        });
+
+        // "Adicionar foto" → volta pra versão com foto, já com prévia da escolhida
+        document.getElementById('foto-vazia').addEventListener('change', (evento) => {
+            const arquivo = evento.target.files[0];
+            if (!arquivo) return;
+
+            document.querySelector('.foto-capa').src = URL.createObjectURL(arquivo);
+            capaVazia.hidden = true;
+            capaComFoto.hidden = false;
+            capaComFoto.querySelector('.btn-trocar').focus();
+        });
+    </script>
+</body>
+</html>

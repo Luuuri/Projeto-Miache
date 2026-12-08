@@ -180,11 +180,11 @@ button {
     font-size: 19px;
 }
 
-.ver-o-peso { background-color: var(--cor-categoria1); }
-.comercio   { background-color: var(--cor-categoria2); }
-.artesanato { background-color: var(--cor-categoria3); }
-.alimentos  { background-color: var(--cor-categoria4); }
-.vestuario  { background-color: var(--cor-categoria5); }
+.ver-o-peso span { background-color: var(--cor-categoria1); }
+.comercio span  { background-color: var(--cor-categoria2); }
+.artesanato span { background-color: var(--cor-categoria3); }
+.alimentos span { background-color: var(--cor-categoria4); }
+.vestuario span { background-color: var(--cor-categoria5); }
 
 /* Destaques */
 .destaques {
@@ -229,6 +229,12 @@ button {
     background: #eceeea;
     color: #788479;
     font-size: 20px;
+}
+
+.img-destaque img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .etiqueta {
@@ -318,6 +324,10 @@ button {
 .btn-cadastro i {
     color: var(--verde);
 }
+
+.btn-cadastro a {
+    text-decoration: none;
+    color: var(--branco);}
 
 .rodape {
     margin-top: 21px;

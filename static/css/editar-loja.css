@@ -1,0 +1,206 @@
+:root {
+    --fonte: Inter, system-ui, sans-serif;
+    --branco: #fff;
+    --texto: #381773;
+    --texto-campo: #183329;
+    --secundario: #6b756f;
+    --roxo: #8142f3;
+    --roxo-claro: #ece2fd;
+    --verde: #ace557;
+    --borda: #997373;
+    --vermelho: #bc202b;
+    --largura: 390px;
+    --margem: 24px;
+    --espaco: 14px;
+    --raio-campo: 12px;
+    --raio-card: 14px;
+}
+
+* { box-sizing: border-box; }
+
+.pagina-editar {
+    margin: 0;
+    background: var(--branco);
+    color: var(--texto);
+    font: 400 14px/20px var(--fonte);
+}
+
+h1, h2, h3, fieldset { margin: 0; }
+a { color: inherit; text-decoration: none; }
+input, button { font: inherit; }
+button { border: 0; background: transparent; color: inherit; cursor: pointer; }
+
+.tela {
+    max-width: var(--largura);
+    margin-inline: auto;
+    padding: 0 var(--margem) 10px;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 84px;
+    margin-left: -8px;
+}
+
+.cabecalho h1 { font-size: 25px; line-height: 32px; }
+
+.form-loja { display: grid; gap: var(--espaco); }
+
+.campo > label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.campo input[type="text"],
+.opcoes-polo {
+    width: 100%;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio-campo);
+    background: var(--branco);
+}
+
+.campo input[type="text"] {
+    height: 50px;
+    padding-inline: 15px;
+    color: var(--texto-campo);
+    font-size: 16px;
+}
+
+fieldset.campo { min-width: 0; padding: 0; border: 0; }
+.campo legend { margin-bottom: 6px; padding: 0; font-weight: 600; }
+
+.opcoes-polo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    padding: 2px 4px;
+}
+
+.opcoes-polo label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    border-radius: 9px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.opcoes-polo input:checked + label {
+    background: var(--verde);
+    font-weight: 600;
+}
+
+.opcoes-polo input:not(:checked) + label > * { display: none; }
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+:where(a, button, input):focus-visible,
+.sr-only:focus-visible + label {
+    outline: 2px solid var(--texto);
+    outline-offset: 2px;
+}
+
+.capa { margin-top: 6px; }
+
+.capa-topo,
+.acoes-capa {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.capa-topo { margin-bottom: 8px; }
+.capa-topo h2 { color: var(--roxo); font-size: 13px; }
+.capa-topo span { color: var(--secundario); font-size: 13px; }
+
+.card-capa {
+    padding: 11px;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio-card);
+}
+
+.foto-capa {
+    display: block;
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.acoes-capa { margin-top: 10px; }
+
+.capa-vazia[hidden] {
+    display: none;
+}
+
+.capa-vazia {
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    padding-block: 8px;
+    text-align: center;
+}
+
+.capa-vazia p {
+    margin: 0;
+    color: var(--secundario);
+    font-size: 13px;
+}
+
+.capa-vazia h3 {
+    color: var(--roxo);
+}
+
+.btn-voltar, .btn-trocar, .btn-remover, .btn-salvar, .btn-cancelar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 48px;
+}
+
+.btn-voltar { width: 48px; flex: none; }
+
+.btn-trocar {
+    min-width: 48px;
+    padding-inline: 12px;
+    border: none;
+    background: var(--roxo-claro);
+    border-radius: 50px;
+    color: var(--roxo);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-remover {
+    min-width: 95px;
+    color: var(--vermelho);
+    font-size: 13px;
+}
+
+.acoes-form { display: grid; gap: 4px; margin-top: 2px; }
+
+.btn-salvar {
+    min-height: 54px;
+    border-radius: var(--raio-card);
+    background: var(--roxo);
+    color: var(--branco);
+    font-weight: 700;
+}
+
+.btn-cancelar { font-size: 13px; font-weight: 500; }

@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Minha Loja - MIAche</title>
 
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
-
     <link rel="stylesheet" href="/static/css/minha-loja.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 </head>
 <body class="pagina-minha-loja">
     <div class="tela">
         <header class="cabecalho-loja">
-            <a class="btn-voltar" href="descobrir.html" aria-label="Voltar para Descobrir">
+            <a class="btn-voltar" 
+            href="/pages/comprador/descobrir.html" 
+            aria-label="Voltar para Descobrir">
                 <span class="espaco-icone" aria-hidden="true">
                     <i class="fa-solid fa-arrow-left"></i>
                 </span>
@@ -21,7 +21,8 @@
 
             <h1>Minha Loja</h1>
 
-            <button class="btn-editar" type="button">Editar loja</button>
+            <button class="btn-editar" 
+            type="button"><a href="/pages/painel/editar-loja.html">Editar loja</a></button>
         </header>
 
         <main class="conteudo-loja">
@@ -39,7 +40,7 @@
                     <ul class="detalhes-loja">
                         <li>
                             <span class="espaco-icone" aria-hidden="true">
-                                <i class="fa-regular fa-location-dot"></i>
+                                <i class="fa-solid fa-location-dot"></i>
                             </span>
                             <span>Setor de Artesanato, Box 14</span>
                         </li>
@@ -66,7 +67,9 @@
 
                 <ul class="lista-produtos">
                     <li class="card-produto">
-                        <div class="miniatura-produto" aria-hidden="true"></div>
+                        <div class="miniatura-produto" aria-hidden="true">
+                            <img src="/static/img/cesta-vime.jpg" alt="Cestas de vime de diferentes tamanhos empilhadas sob uma mesa">
+                        </div>
 
                         <div class="info-produto">
                             <h3>Cesta de Vime<br>Natural</h3>
@@ -75,13 +78,15 @@
 
                         <button class="btn-opcoes" type="button" aria-label="Opções de Cesta de Vime Natural">
                             <span class="espaco-icone" aria-hidden="true">
-                                <i class="fa-solid fa-ellipsis"></i>
+                                <i class="fa-solid fa-ellipsis-vertical"></i>
                             </span>
                         </button>
                     </li>
 
                     <li class="card-produto">
-                        <div class="miniatura-produto" aria-hidden="true"></div>
+                        <div class="miniatura-produto" aria-hidden="true">
+                            <img src="/static/img/bolsa-palha.jpg" alt="Um cabide vertical com bolsas de palha penduradas">
+                        </div>
 
                         <div class="info-produto">
                             <h3>Bolsa de Palha<br>Artesanal</h3>
@@ -90,13 +95,15 @@
 
                         <button class="btn-opcoes" type="button" aria-label="Opções de Bolsa de Palha Artesanal">
                             <span class="espaco-icone" aria-hidden="true">
-                                <i class="fa-solid fa-ellipsis"></i>
+                                <i class="fa-solid fa-ellipsis-vertical"></i>
                             </span>
                         </button>
                     </li>
 
                     <li class="card-produto">
-                        <div class="miniatura-produto" aria-hidden="true"></div>
+                        <div class="miniatura-produto" aria-hidden="true">
+                            <img src="/static/img/jogo-americano.jpg" alt="Jogo americano bege artesanal com detalhes verdes">
+                        </div>
 
                         <div class="info-produto">
                             <h3>Jogo Americano<br>de Fibra</h3>
@@ -105,7 +112,7 @@
 
                         <button class="btn-opcoes" type="button" aria-label="Opções de Jogo Americano de Fibra">
                             <span class="espaco-icone" aria-hidden="true">
-                                <i class="fa-solid fa-ellipsis"></i>
+                                <i class="fa-solid fa-ellipsis-vertical"></i>
                             </span>
                         </button>
                     </li>

@@ -12,7 +12,7 @@
 <body>
     <div class="tela">
         <nav class="barra-topo" aria-label="Navegação principal">
-            <a href="inicio">
+            <a href="#inicio">
                 <img class="logo" src="/static/img/logotipo-verde.png" alt="MIAche — início">
             </a>
 
@@ -23,7 +23,7 @@
         </nav>
 
         <main>
-            <header class="cabecalho inicio">
+            <header class="cabecalho" id="inicio">
                 <h1>Seu próximo achado<br>está por aqui.</h1>
                 <p>Explore o melhor de quem é daqui.</p>
             </header>
@@ -48,31 +48,31 @@
                     <li>
                         <button class="card-categoria ver-o-peso" type="button">
                             <span class="icone-categoria"><i class="fa-solid fa-shop" aria-hidden="true"></i></span>
-                            <span>Ver-o-Peso</span>
+                            <p>Ver-o-Peso</p>
                         </button>
                     </li>
                     <li>
                         <button class="card-categoria comercio" type="button">
                             <span class="icone-categoria"><i class="fa-solid fa-building" aria-hidden="true"></i></span>
-                            <span>Comércio</span>
+                            <p>Comércio</p>
                         </button>
                     </li>
                     <li>
                         <button class="card-categoria artesanato" type="button">
                             <span class="icone-categoria"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></span>
-                            <span>Artesanato</span>
+                            <p>Artesanato</p>
                         </button>
                     </li>
                     <li>
                         <button class="card-categoria alimentos" type="button">
                             <span class="icone-categoria"><i class="fa-solid fa-fish" aria-hidden="true"></i></span>
-                            <span>Alimentos</span>
+                            <p>Alimentos</p>
                         </button>
                     </li>
                     <li>
                         <button class="card-categoria vestuario" type="button">
                             <span class="icone-categoria"><i class="fa-solid fa-shirt" aria-hidden="true"></i></span>
-                            <span>Vestuário</span>
+                            <p>Vestuário</p>
                         </button>
                     </li>
                 </ul>
@@ -85,7 +85,7 @@
                 <div class="cards-destaque">
                     <article class="card-destaque">
                         <div class="img-destaque" aria-hidden="true">
-                            <i class="fa-regular fa-image"></i>
+                            <img src="/static/img/cesta-vime.jpg" alt="">
                         </div>
 
                         <div class="info-destaque">
@@ -101,7 +101,7 @@
 
                     <article class="card-destaque">
                         <div class="img-destaque" aria-hidden="true">
-                            <i class="fa-regular fa-image"></i>
+                            <img src="/static/img/castanha-para.jpg" alt="">
                         </div>
 
                         <div class="info-destaque">
@@ -127,7 +127,8 @@
                 <p>Cadastre seu estabelecimento no MIAche e alcance mais clientes!</p>
 
                 <button class="btn-cadastro" type="button">
-                    CADASTRAR MINHA LOJA
+                    <a href="/pages/contas/cadastro-conta.html">CADASTRAR MINHA LOJA</a>
+                    
                     <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                 </button>
             </section>
